@@ -1,0 +1,20 @@
+{
+  "defaultModel": "deepseek-v4.1-flash-free",
+  "upstreamTimeoutMs": 120000,
+  "maxBodyBytes": 10485760,
+  "autoUpdate": false,
+  "modelGroups": {},
+  "reasoningEffort": "",
+  "upstreamKeys": [
+    { "id": "official", "kind": "public", "enabled": true, "weight": 1, "models": [] },
+    {
+      "id": "vendor-b",
+      "kind": "custom",
+      "key": "isi-kunci-penyedia-b",
+      "enabled": false,
+      "weight": 1,
+      "models": ["glm-*"],
+      "baseUrl": "https://b.example.com/v1"
+    }
+  ]
+}
